@@ -1,0 +1,34 @@
+# Kişisel Finansal Analiz ve Otomasyon Ekosistemi
+# Python 3.10+ gereklidir
+
+# Web Framework
+streamlit>=1.29.0
+
+# Veri İşleme
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Finansal Veri API'leri
+yfinance>=0.2.33
+tiingo>=0.14.0
+
+# Veritabanı
+sqlalchemy>=2.0.0
+
+# AI/LLM Entegrasyonu (DeepSeek için OpenAI uyumlu client)
+openai>=1.6.0
+
+# Görselleştirme
+plotly>=5.18.0
+
+# Dosya İzleme (Hot Reload)
+watchdog>=3.0.0
+
+# Yardımcı Kütüphaneler
+python-dateutil>=2.8.2
+requests>=2.31.0
+feedparser>=6.0.10  # RSS haber çekimi için
+python-dotenv>=1.0.0  # .env dosyasi yonetimi
+
+# Web Scraping (Kurumsal Raporlar)
+firecrawl-py>=0.0.14  # Firecrawl API ile web scraping

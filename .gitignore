@@ -1,0 +1,77 @@
+# Sanal Ortam
+venv/
+env/
+.venv/
+
+# API Anahtarlari ve Gizli Bilgiler (KRITIK!)
+.env
+.streamlit/secrets.toml
+
+# Veritabanı Dosyaları
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/finance.db
+
+# Python Önbellek
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE ve Editör Dosyaları
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Test ve Coverage
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+
+# Log Dosyaları
+*.log
+logs/
+
+# Geçici Dosyalar
+*.tmp
+*.temp
+.cache/
